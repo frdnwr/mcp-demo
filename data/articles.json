@@ -1,0 +1,44 @@
+[
+  {
+    "id": "billing-vat",
+    "title": "Why is VAT added to my invoice?",
+    "url": "https://example.com/help/billing-vat",
+    "tags": ["billing", "vat", "tax", "invoice", "price"],
+    "body": "VAT is added at the rate of the billing country on the invoice total. Business customers with a valid EU VAT number can enter it under Settings > Billing to be charged without VAT. Invoices are issued automatically on the first of each month and are available under Settings > Invoices."
+  },
+  {
+    "id": "cancel-subscription",
+    "title": "How to cancel or pause a subscription",
+    "url": "https://example.com/help/cancel-subscription",
+    "tags": ["subscription", "cancel", "pause", "billing", "refund"],
+    "body": "Cancel under Settings > Plan > Cancel plan. Access continues until the end of the paid period; there are no partial-month refunds. Pausing is available on annual plans for up to two months per year and keeps your data and configuration intact."
+  },
+  {
+    "id": "api-rate-limits",
+    "title": "API rate limits and 429 errors",
+    "url": "https://example.com/help/api-rate-limits",
+    "tags": ["api", "rate limit", "429", "error", "integration"],
+    "body": "The API allows 120 requests per minute per token. A 429 response includes a Retry-After header in seconds. Back off exponentially starting at one second. Bulk endpoints accept up to 100 ids per request and do not count each id separately against the limit."
+  },
+  {
+    "id": "export-data",
+    "title": "Exporting your data",
+    "url": "https://example.com/help/export-data",
+    "tags": ["export", "backup", "csv", "json", "data"],
+    "body": "Full exports are available under Settings > Data > Export as CSV or JSON. Small exports download immediately; exports over 1 GB are prepared in the background and the link is emailed within 30 minutes. The link expires after 24 hours."
+  },
+  {
+    "id": "sso-setup",
+    "title": "Setting up single sign-on (SSO)",
+    "url": "https://example.com/help/sso-setup",
+    "tags": ["sso", "saml", "login", "security", "admin"],
+    "body": "SSO is available on the Business plan and supports SAML 2.0 and OIDC. Add your identity provider under Settings > Security > SSO, upload the metadata XML, and map email and name attributes. Test with a single account before enforcing SSO for the whole workspace."
+  },
+  {
+    "id": "refund-policy",
+    "title": "Refund policy",
+    "url": "https://example.com/help/refund-policy",
+    "tags": ["refund", "billing", "policy", "money back"],
+    "body": "Monthly plans can be refunded within 7 days of the charge if the account used fewer than 100 API requests. Annual plans are refundable pro rata within 30 days. Refunds above $200 are approved by a human and take 5 to 10 business days to appear."
+  }
+]
